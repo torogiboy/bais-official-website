@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+<title id="title">BAIHS temporary logo placeholder</title><desc id="desc">A green and gold school emblem placeholder with a book, mountain and sprout.</desc>
+<circle cx="110" cy="110" r="102" fill="#fff" stroke="#c9a227" stroke-width="8"/>
+<circle cx="110" cy="110" r="88" fill="#075b35"/>
+<path d="M35 112 Q110 45 185 112 L185 142 Q110 91 35 142Z" fill="#d8b64c"/>
+<path d="M67 142 Q88 126 110 142 Q132 126 153 142 L153 169 Q131 153 110 169 Q89 153 67 169Z" fill="#fff"/>
+<path d="M110 139V169" stroke="#075b35" stroke-width="3"/>
+<path d="M110 111 C96 93 102 78 110 68 C118 81 124 95 110 111Z" fill="#7fc36b"/>
+<path d="M110 110 C88 108 79 94 77 83 C94 84 108 93 110 110Z" fill="#a5d68d"/>
+<path d="M110 110 C132 108 141 94 143 83 C126 84 112 93 110 110Z" fill="#a5d68d"/>
+<text x="110" y="191" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#075b35">BAIHS</text>
+</svg>
